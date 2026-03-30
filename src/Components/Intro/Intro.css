@@ -1,0 +1,200 @@
+/* .intro{
+  display: flex;
+  height: 77vh;
+  margin-top: 6rem;
+}
+.left{
+  display: flex;
+  position: relative;
+  flex: 1;
+  flex-direction: column;
+  gap: 2rem;
+}
+.name{
+  display: flex;
+  flex-direction: column;
+}
+.name>:nth-child(1){
+  color: var(--black);
+  font-weight: bold;
+  font-size: 3rem;
+
+}
+.name>:nth-child(2){
+  color: var(--orange);
+  font-weight: bold;
+  font-size: 3rem;
+
+}
+.name>:nth-child(3){
+  color: var(--gray);
+  font-weight: 100;
+  font-size: 14px;
+  margin-top: 10px;
+ 
+
+}
+
+.button{
+  width: 6rem;
+  height: 3rem;
+}
+.i-icons{
+  display: flex;
+  margin-top: 3rem;
+  gap: 0rem;
+}
+.i-icons>*{
+  transform: scale(0.5);
+}
+.i-icons>*:hover{
+  cursor: pointer;
+}
+
+.right{
+  display: flex;
+  position: relative;
+  flex: 1;
+}
+.girl{
+  height: 15rem;
+   top: 5%;
+   left: 25%;
+   border-radius: 10%;
+}
+.right>*{
+position: absolute;
+z-index: 1;
+}
+.right>:nth-child(1){
+  transform: scale(0.69);
+  left: -15%;
+  top: -9%;
+}
+.right>:nth-child(2){
+  transform: scale(0.69);
+  left: -3rem;
+  top: -4.6rem;
+}
+
+.right>:nth-child(3){
+  transform: scale(1.4);
+  left: 28%;
+ 
+}
+.blur{
+  position: absolute;
+  width: 22rem;
+  height: 14rem;
+  border-radius: 50%;
+  background: #edd0ff;
+  filter: blur(72px);
+  z-index: -9;
+  top: -18%;
+  left: 56%;
+
+} */
+.intro {
+  display: flex;
+  height: 77vh;
+  margin-top: 6rem;
+}
+
+.left {
+  display: flex;
+  position: relative;
+  flex: 1;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.name {
+  display: flex;
+  flex-direction: column;
+}
+
+.name > :nth-child(1) {
+  color: var(--black);
+  font-weight: bold;
+  font-size: 3rem;
+}
+
+.name > :nth-child(2) {
+  color: var(--orange);
+  font-weight: bold;
+  font-size: 3rem;
+}
+
+.name > :nth-child(3) {
+  color: var(--gray);
+  font-weight: 100;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.button {
+  width: 6rem;
+  height: 3rem;
+}
+
+.i-icons {
+  display: flex;
+  margin-top: 3rem;
+}
+
+.i-icons > * {
+  transform: scale(0.5);
+}
+
+.right {
+  display: flex;
+  position: relative;
+  flex: 1;
+}
+
+.girl {
+  position: absolute;
+  height: 15rem;
+  top: 5%;
+  left: 25%;
+  border-radius: 10%;
+}
+
+/* 🔥 IMPORTANT */
+.right > * {
+  position: absolute;
+  z-index: 1;
+}
+
+.right > :nth-child(1) {
+  transform: scale(0.69);
+  left: -15%;
+  top: -9%;
+}
+
+.right > :nth-child(2) {
+  transform: scale(0.69);
+  left: -3rem;
+  top: -4.6rem;
+}
+
+.right > :nth-child(3) {
+  transform: scale(1.4);
+  left: 28%;
+}
+
+.floating-div {
+  position: absolute;
+}
+
+.blur {
+  position: absolute;
+  width: 22rem;
+  height: 14rem;
+  border-radius: 50%;
+  background: #edd0ff;
+  filter: blur(72px);
+  z-index: -9;
+  top: -18%;
+  left: 56%;
+}
